@@ -1,0 +1,9 @@
+# Las 3 ideas del usuario (a discutir, destruir o aceptar)
+
+1. **Firma portable**: ¿qué parte de la forma de moverse sobrevive del Combine a la NFL? Tracking Combine → característica reproducible en NFL → rendimiento adicional vs contexto. Representaciones: (a) simple: velocidad de entrada, pérdida de velocidad en giro, tiempo de recuperación; (b) firma completa: mapas velocidad × velocidad de giro, curvas alineadas, wavelets (inspiración MotionMapper), reducidas con FPCA/NMF; mapa Combine→NFL vía ridge o Procrustes. Ajuste por ruta/cobertura/equipo; residuo = movimiento ajustado por contexto. Pruebas: transferencia (Combine predice rasgos NFL mejor que tiempos tradicionales) + utilidad (añade predicción de separación sobre contexto + tests tradicionales). Comparadores empíricos alineados como "fantasmas". Foco WR.
+
+2. **Fantasmas de maniobra**: simulador pequeño de maniobras condicionado al perfil del Combine (distribuciones de aceleración/frenado/giro condicionadas por velocidad, jerárquicas; restricción a_lat = v²κ). Para posición inicial, velocidad y geometría de ruta: distribución de trayectorias y tiempos. Comparar fantasma genérico vs con medidas tradicionales vs con tracking del Combine. Validar contra maniobras NFL reales (tiempo, velocidad de salida, cobertura de intervalos) y que añada info sobre rendimiento. Nota: el ganador 2026 usó defensores fantasma.
+
+3. **Talento y sistema**: interacciones perfil Combine × familia de tareas (rutas). rendimiento = contexto + perfil + perfil×tarea, regularizado/jerárquico. Comparar candidatos bajo la misma mezcla de tareas. Escenarios de asignación (no causales).
+
+Protocolo común propuesto por el usuario: ablación (contexto → +tradicional → +cinemática simple → +método), CV agrupada por jugador, holdout temporal, aprender todo dentro del train, bootstrap por jugador, control negativo por permutación Combine–NFL, representatividad, simulación de potencia previa, métrica principal prefijada.

@@ -1,0 +1,40 @@
+WR separation residual odd/even r=0.46 SB=0.63 n=69
+n WR=70
+  sep        ~ C_v40     | -       : r=+0.16 [-0.10,+0.40] n=64
+  sep        ~ C_v40     | wt      : r=+0.01 [-0.25,+0.27] n=64
+  sep        ~ C_v40     | forty+wt: r=-0.03 [-0.34,+0.23] n=64
+  sep        ~ util      | wt      : r=-0.00 [-0.26,+0.26] n=64
+  sep        ~ util_vert | wt      : r=+0.12 [-0.17,+0.39] n=64
+  sep        ~ C_pk5     | wt      : r=+0.19 [-0.04,+0.42] n=70
+  sep_vert   ~ C_v40     | -       : r=+0.06 [-0.18,+0.31] n=64
+  sep_vert   ~ C_v40     | wt      : r=-0.09 [-0.30,+0.19] n=64
+  sep_vert   ~ C_v40     | forty+wt: r=-0.12 [-0.36,+0.17] n=64
+  sep_vert   ~ util      | wt      : r=-0.12 [-0.37,+0.14] n=64
+  sep_vert   ~ util_vert | wt      : r=+0.01 [-0.28,+0.28] n=64
+  sep_vert   ~ C_pk5     | wt      : r=+0.29 [+0.10,+0.48] n=70
+  sep_break  ~ C_v40     | -       : r=+0.14 [-0.17,+0.40] n=63
+  sep_break  ~ C_v40     | wt      : r=+0.04 [-0.24,+0.36] n=63
+  sep_break  ~ C_v40     | forty+wt: r=-0.06 [-0.32,+0.24] n=63
+  sep_break  ~ util      | wt      : r=+0.07 [-0.20,+0.37] n=63
+  sep_break  ~ util_vert | wt      : r=+0.16 [-0.13,+0.45] n=63
+  sep_break  ~ C_pk5     | wt      : r=+0.15 [-0.07,+0.38] n=69
+  sep_quick  ~ C_v40     | -       : r=-0.17 [-0.47,+0.15] n=44
+  sep_quick  ~ C_v40     | wt      : r=-0.15 [-0.45,+0.23] n=44
+  sep_quick  ~ C_v40     | forty+wt: r=-0.19 [-0.50,+0.14] n=44
+  sep_quick  ~ util      | wt      : r=+0.13 [-0.17,+0.43] n=44
+  sep_quick  ~ util_vert | wt      : r=+0.14 [-0.23,+0.45] n=44
+  sep_quick  ~ C_pk5     | wt      : r=-0.01 [-0.29,+0.28] n=49
+  sep_cross  ~ C_v40     | -       : r=+0.14 [-0.12,+0.40] n=57
+  sep_cross  ~ C_v40     | wt      : r=+0.01 [-0.29,+0.30] n=57
+  sep_cross  ~ C_v40     | forty+wt: r=-0.06 [-0.37,+0.28] n=57
+  sep_cross  ~ util      | wt      : r=-0.06 [-0.32,+0.22] n=57
+  sep_cross  ~ util_vert | wt      : r=+0.06 [-0.24,+0.30] n=57
+  sep_cross  ~ C_pk5     | wt      : r=+0.19 [-0.07,+0.44] n=63
+  sep_short  ~ C_v40     | -       : r=+0.35 [+0.02,+0.60] n=41
+  sep_short  ~ C_v40     | wt      : r=+0.26 [-0.00,+0.54] n=41
+  sep_short  ~ C_v40     | forty+wt: r=+0.14 [-0.21,+0.48] n=41
+  sep_short  ~ util      | wt      : r=+0.11 [-0.23,+0.45] n=41
+  sep_short  ~ util_vert | wt      : r=+0.19 [-0.12,+0.46] n=41
+  sep_short  ~ C_pk5     | wt      : r=-0.16 [-0.46,+0.14] n=46
+util median 0.82 IQR 0.80-0.83; util_vert median 0.80
+vertical-route p90 speed odd/even r=0.66 SB=0.79 n=68

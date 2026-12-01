@@ -1,0 +1,7 @@
+# Datos de la competencia (no redistribuibles) y papers (copyright)
+nfl-big-data-bowl-2027/
+*.csv
+*.parquet
+*.pdf
+__pycache__/
+.DS_Store

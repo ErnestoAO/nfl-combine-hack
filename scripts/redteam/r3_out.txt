@@ -1,0 +1,43 @@
+== 1. Opportunity-matched maxima: P(max over k random game plays > Combine max), k = n Combine attempts
+  overall mean prob 0.095 (n=337, median k=10); share players with p>0.5: 0.039
+  by pos: DB:0.15(n=79) DL:0.02(n=88) OL:0.01(n=77) TE:0.11(n=23) WR:0.23(n=70)
+
+== 2. Drill-specific braking transfer, within position, raw and partial|weight (Spearman, boot CI)
+  SHORT_SHUTTLE                  ALL n=116 rho=+0.56 [+0.43,+0.66]  partial|wt=+0.07 [-0.11,+0.27]
+  SHORT_SHUTTLE                  DB  n= 20 rho=-0.06 [-0.52,+0.43]  partial|wt=-0.20 [-0.64,+0.34]
+  SHORT_SHUTTLE                  DL  n= 25 rho=+0.60 [+0.25,+0.83]  partial|wt=+0.28 [-0.06,+0.63]
+  SHORT_SHUTTLE                  OL  n= 39 rho=-0.12 [-0.46,+0.23]  partial|wt=-0.10 [-0.42,+0.21]
+  SHORT_SHUTTLE                  WR  n= 21 rho=-0.07 [-0.44,+0.37]  partial|wt=-0.07 [-0.48,+0.35]
+  THREE_CONE_DRILL               ALL n=109 rho=+0.52 [+0.37,+0.65]  partial|wt=+0.10 [-0.10,+0.31]
+  THREE_CONE_DRILL               DL  n= 34 rho=+0.22 [-0.11,+0.54]  partial|wt=-0.23 [-0.53,+0.18]
+  THREE_CONE_DRILL               OL  n= 31 rho=+0.25 [-0.10,+0.59]  partial|wt=+0.19 [-0.22,+0.53]
+  THREE_CONE_DRILL               WR  n= 18 rho=-0.10 [-0.56,+0.39]  partial|wt=-0.15 [-0.60,+0.47]
+  CURL_ROUTE                     ALL n= 66 rho=+0.13 [-0.12,+0.36]  partial|wt=+0.12 [-0.11,+0.37]
+  CURL_ROUTE                     WR  n= 66 rho=+0.13 [-0.12,+0.36]  partial|wt=+0.12 [-0.12,+0.37]
+  COMEBACK_ROUTE                 ALL n= 62 rho=+0.03 [-0.21,+0.28]  partial|wt=+0.03 [-0.21,+0.28]
+  COMEBACK_ROUTE                 WR  n= 62 rho=+0.03 [-0.22,+0.28]  partial|wt=+0.03 [-0.23,+0.29]
+  GAUNTLET_DRILL                 ALL n=169 rho=+0.35 [+0.20,+0.48]  partial|wt=+0.36 [+0.22,+0.49]
+  GAUNTLET_DRILL                 DB  n= 77 rho=-0.16 [-0.37,+0.05]  partial|wt=-0.16 [-0.37,+0.07]
+  GAUNTLET_DRILL                 TE  n= 22 rho=-0.00 [-0.46,+0.48]  partial|wt=-0.03 [-0.48,+0.42]
+  GAUNTLET_DRILL                 WR  n= 70 rho=+0.10 [-0.15,+0.34]  partial|wt=+0.09 [-0.15,+0.31]
+  FRONT_START_WAVE_DRILL_AND_LAT ALL n= 84 rho=+0.42 [+0.23,+0.58]  partial|wt=+0.08 [-0.18,+0.32]
+  FRONT_START_WAVE_DRILL_AND_LAT DL  n= 84 rho=+0.42 [+0.21,+0.59]  partial|wt=+0.08 [-0.14,+0.30]
+  TERYL_AUSTIN_DRILL_2           ALL n= 73 rho=+0.04 [-0.20,+0.28]  partial|wt=+0.04 [-0.20,+0.25]
+  TERYL_AUSTIN_DRILL_2           DB  n= 73 rho=+0.04 [-0.21,+0.28]  partial|wt=+0.04 [-0.22,+0.25]
+  PASS_PRO-MIRROR_DRILL          ALL n= 53 rho=-0.02 [-0.30,+0.23]  partial|wt=-0.03 [-0.29,+0.25]
+  PASS_PRO-MIRROR_DRILL          OL  n= 53 rho=-0.02 [-0.28,+0.27]  partial|wt=-0.03 [-0.29,+0.25]
+  PASS_PRO_MIRROR_DRILL          ALL n= 24 rho=+0.11 [-0.31,+0.50]  partial|wt=+0.11 [-0.30,+0.58]
+  PASS_PRO_MIRROR_DRILL          OL  n= 24 rho=+0.11 [-0.33,+0.52]  partial|wt=+0.11 [-0.34,+0.56]
+
+== 3. Pooled braking transfer (any-drill max d05 -> game p90 clean): raw 0.40; partial|wt 0.25; partial|wt+pos dummies 0.05
+   weight vs game braking rho -0.73 ; weight vs combine braking rho -0.32
+
+== 4. Top speed: tracked 40 max (SG7) vs game p95, partial | forty + weight
+  WR n=64: -forty rho 0.55; tracked-max partial|forty+wt 0.36 [0.10,0.55]
+  DB n=68: -forty rho 0.36; tracked-max partial|forty+wt 0.01 [-0.21,0.23]
+  DL n=70: -forty rho 0.65; tracked-max partial|forty+wt -0.02 [-0.28,0.29]
+  OL n=63: -forty rho 0.10; tracked-max partial|forty+wt 0.12 [-0.14,0.36]
+  TE n=20: -forty rho 0.49; tracked-max partial|forty+wt -0.14 [-0.70,0.49]
+
+== 5. Game braking metric by position (median G p90 clean d05): DB:3.80 DL:3.45 OL:2.76 TE:4.30 WR:4.86
+   Combine any-drill max d05 by position: DB:6.14 DL:6.61 OL:5.46 TE:6.53 WR:7.11

@@ -1,0 +1,138 @@
+== A. Combine drills: per-attempt peak decel (SG7 a_lon, yd/s^2) and peak 0.5s speed drop rate (d05), medians across attempts
+      drill_type                                        dname   n  vmax  peak_dec  peak_dec_p90  peak_d05
+ SKILL_DRILLS_LB                 SHUFFLE_SPRINT_AND_COD_DRILL   4  7.32      7.95          8.07      7.43
+   SHORT_SHUTTLE                                SHORT_SHUTTLE 170  5.45      8.00          9.20      6.95
+ SKILL_DRILLS_DL  FRONT_START_WAVE_DRILL_AND_LATERAL_REACTION 112  7.70      7.20          8.16      6.34
+ SKILL_DRILLS_WR                                   CURL_ROUTE 103  7.04      7.02          7.93      6.34
+ SKILL_DRILLS_WR                               COMEBACK_ROUTE  98  8.13      6.77          8.93      6.10
+ SKILL_DRILLS_TE                                   HOOK_ROUTE  41  7.07      6.83          7.39      6.08
+ SKILL_DRILLS_WR                            SLOT_STRIKE_ROUTE 101  8.08      6.94          8.06      5.92
+ SKILL_DRILLS_LB                                   WAVE_DRILL   4  6.85      6.31          6.54      5.66
+ SKILL_DRILLS_DB                         TERYL_AUSTIN_DRILL_2 111  8.44      6.69          7.91      5.52
+THREE_CONE_DRILL                             THREE_CONE_DRILL 160  6.19      6.14          7.27      4.87
+ SKILL_DRILLS_LB                       FOUR_BAG_SHUFFLE_DRILL   3  7.98      6.05          6.38      4.64
+ SKILL_DRILLS_DB                         TERYL_AUSTIN_DRILL_1 101  7.94      5.29          6.48      4.60
+ SKILL_DRILLS_OL                        PASS_PRO-MIRROR_DRILL 121  5.35      5.69          6.43      4.56
+ SKILL_DRILLS_LB                            SHORT_ZONE_BREAKS   4  7.81      4.94          5.85      4.47
+ SKILL_DRILLS_OL       FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE 120  7.35      5.20          6.26      4.38
+ SKILL_DRILLS_DL                           RUN_AND_CLUB_DRILL 112  5.45      4.96          5.58      4.33
+ SKILL_DRILLS_DL                  SHORT_ZONE_BREAK_FLAT_WHEEL  20  8.05      4.59          6.52      4.29
+ SKILL_DRILLS_DB                                    BOX_DRILL 122  7.29      5.02          5.96      4.23
+ SKILL_DRILLS_LB                         BACK_PEDAL_AND_REACT   4  7.44      4.58          4.96      4.22
+ SKILL_DRILLS_DL                         BACK_PEDAL_AND_REACT  55  7.02      4.89          6.00      4.12
+ SKILL_DRILLS_TE                                     IN_ROUTE  40  7.57      3.98          4.83      3.61
+ SKILL_DRILLS_DL                       FOUR_BAG_AGILITY_DRILL 112  7.12      4.02          4.76      3.50
+ SKILL_DRILLS_DB                                      W_DRILL 121  8.03      4.28          5.23      3.43
+ SKILL_DRILLS_DL                      SHORT_ZONE_BREAK_INSIDE  18  7.68      3.68          4.90      3.29
+ SKILL_DRILLS_OL                      OL_PULL_DRILL_LONG_PULL  93  6.79      3.18          3.99      2.73
+ SKILL_DRILLS_DL                           RUN_THE_HOOP_DRILL 109  5.92      3.26          4.09      2.73
+ SKILL_DRILLS_WR                                 CIRCUS_ROUTE  37  8.27      2.85          3.97      2.55
+ SKILL_DRILLS_DB BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION 122  9.12      2.78          5.09      2.48
+ SKILL_DRILLS_DL                           BODY_CONTROL_DRILL 111  8.17      3.01          6.29      2.45
+ SKILL_DRILLS_WR                               GAUNTLET_DRILL 107  8.76      2.40          3.99      2.14
+ SKILL_DRILLS_DL                            SHORT_ZONE_BREAKS  36  7.40      2.65          5.51      2.11
+ SKILL_DRILLS_WR                                 DAGGER_ROUTE 107  8.27      2.18          3.53      1.93
+ SKILL_DRILLS_OL                                 SCREEN_DRILL 119  6.92      2.71          4.36      1.91
+ SKILL_DRILLS_WR                                    SPEED_OUT 107  6.98      2.56          4.58      1.91
+ SKILL_DRILLS_WR                              SLOT_SAIL_ROUTE  98  8.40      2.06          3.49      1.80
+ SKILL_DRILLS_TE                              BLOCK_EXPLOSION  39  2.09      1.97          3.13      1.67
+ SKILL_DRILLS_WR                                RED_ZONE_FADE  98  6.37      1.94          2.95      1.65
+ SKILL_DRILLS_TE                         OVER_SHOULDER_ADJUST  30  8.58      1.80          3.23      1.60
+ SKILL_DRILLS_TE                                 CORNER_ROUTE  30  8.94      1.94          2.95      1.56
+ SKILL_DRILLS_WR                            POST_CORNER_ROUTE 101  9.07      1.91          3.51      1.56
+ SKILL_DRILLS_WR                                     GO_ROUTE  98 10.15      1.80          3.79      1.50
+ SKILL_DRILLS_DB                               GAUNTLET_DRILL 119  8.63      1.73          3.16      1.43
+ SKILL_DRILLS_TE                     OVER_THE_SHOULDER_ADJUST  12  9.26      1.72          3.30      1.43
+ SKILL_DRILLS_OL                               PASS_RUSH_DROP 120  5.59      1.87          3.18      1.37
+ SKILL_DRILLS_TE                               GAUNTLET_DRILL  41  8.54      1.43          2.60      1.29
+ SKILL_DRILLS_TE                                END_ZONE_FADE  28  6.55      1.57          2.25      1.24
+ SKILL_DRILLS_DB       BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL 122  8.09      1.36          2.43      1.01
+ SKILL_DRILLS_WR                         OVER_SHOULDER_ADJUST 100  7.55      1.17          2.63      0.97
+ SKILL_DRILLS_TE                                  WHEEL_ROUTE  40  8.91      1.22          2.55      0.92
+ SKILL_DRILLS_DL                     SHORT_ZONE_BREAK_FORWARD  20  7.28      1.13          1.67      0.87
+ SKILL_DRILLS_TE                                   FLAT_ROUTE  42  8.18      0.81          1.79      0.64
+ SKILL_DRILLS_DB                                         LINE  33  8.23      0.62          1.29      0.31
+ SKILL_DRILLS_DL                              PASS_RUSH_DRILL 114  7.63      0.78          1.59      0.25
+ SKILL_DRILLS_LB                              PASS_RUSH_DRILL   4  8.42      0.74          1.60      0.25
+ SKILL_DRILLS_DB                                   LINE_DRILL  85  7.79      0.43          1.74      0.20
+ FORTY_YARD_DASH                              FORTY_YARD_DASH 418 10.58      0.24          0.62     -0.07
+ SKILL_DRILLS_WR                                  SLANT_ROUTE 107  8.08     -0.31          0.68     -0.62
+ SKILL_DRILLS_OL                OL_PULL_DRILL_DEEP_SHORT_PULL  98  7.87     -0.38          0.39     -0.77
+ SKILL_DRILLS_OL                     OL_PULL_DRILL_FOLD_BLOCK 119  6.95     -0.33          0.97     -0.83
+
+== C. Plausibility (game post-snap frames <=8s, SG7): share of frames with a_lon < -11 yd/s^2 (~-10 m/s^2): 0.00006 ; < -15: 0.000024
+   Combine: share < -11: 0.00000 ; < -15: 0.000000
+   game d05 (0.5s sustained) > 11: 0.00000 ; combine 0.00000
+
+== B. "Game brakes harder than Combine" share of players (players with >=50 REG plays and Combine tracking), Wilson 95% CI
+  env.py replication: frame p95 vendor-decel s>=3, game vs combine: 0.923 [0.889,0.947] n=337 | medG=3.25 medC=2.04 | DB:1.00 DL:0.76 OL:0.95 TE:1.00 WR:0.99
+  same pipeline SG7 frame p95 s>=3: 0.899 [0.862,0.927] n=337 | medG=3.25 medC=2.17 | DB:1.00 DL:0.72 OL:0.91 TE:1.00 WR:0.97
+  game MAX play-peak (SG7) > combine max of any drill: 0.760 [0.711,0.802] n=337 | medG=9.43 medC=7.32 | DB:0.96 DL:0.66 OL:0.48 TE:0.87 WR:0.93
+  game p90 play-peak (SG7, all post-snap) > combine max any drill: 0.047 [0.029,0.076] n=337 | medG=5.56 medC=7.32 | DB:0.11 DL:0.00 OL:0.00 TE:0.04 WR:0.09
+  game p90 play-peak CLEAN (pre-contact-1s) > combine max any drill: 0.009 [0.003,0.026] n=337 | medG=4.09 medC=7.32 | DB:0.01 DL:0.00 OL:0.00 TE:0.00 WR:0.03
+  game median play-peak CLEAN > combine max any drill: 0.000 [-0.000,0.011] n=337 | medG=1.22 medC=7.32 | DB:0.00 DL:0.00 OL:0.00 TE:0.00 WR:0.00
+  SG11 heavy smoothing: game p90 clean > combine max: 0.009 [0.003,0.026] n=337 | medG=3.79 medC=6.99 | DB:0.01 DL:0.00 OL:0.00 TE:0.00 WR:0.03
+  0.5s sustained d05: game p90 clean > combine max: 0.009 [0.003,0.026] n=337 | medG=3.75 medC=6.44 | DB:0.01 DL:0.00 OL:0.00 TE:0.00 WR:0.03
+  0.5s sustained d05 SG11: game p90 clean > combine max: 0.009 [0.003,0.026] n=337 | medG=3.48 medC=6.12 | DB:0.01 DL:0.00 OL:0.00 TE:0.00 WR:0.03
+  0.5s d05: game MAX clean > combine max: 0.537 [0.484,0.590] n=337 | medG=6.56 medC=6.44 | DB:0.82 DL:0.27 OL:0.27 TE:0.65 WR:0.80
+  vendor-s: game p90 clean > combine max: 0.006 [0.002,0.021] n=337 | medG=4.25 medC=7.25 | DB:0.01 DL:0.00 OL:0.00 TE:0.00 WR:0.01
+
+== D. Speed-band matched: combine max d05 (start speed band) vs game p90 of play-peak d05 in same band (clean windows)
+  band 3-5: share G90>Cmax 0.02 [0.01,0.05] n=336; median C 6.31 G90 3.75 Gmed 0.67; rho 0.33
+  band 5-7: share G90>Cmax 0.22 [0.18,0.28] n=273; median C 5.76 G90 3.77 Gmed 0.58; rho 0.48
+  band 7+: share G90>Cmax 0.37 [0.30,0.44] n=167; median C 4.04 G90 3.40 Gmed 0.91; rho 0.36
+  Combine attempts with a braking event (d05>4) starting >=7 yd/s, by drill:
+   drill_type
+   SKILL_DRILLS_DB     32
+   SKILL_DRILLS_DL      6
+   SKILL_DRILLS_LB      1
+   SKILL_DRILLS_TE      8
+   SKILL_DRILLS_WR    163
+   players with any >=7 yd/s braking event in Combine: 137 of 510
+
+== E. Top speed (SG7 from x,y): Combine 40 max vs game p95 of play-max speed (all post-snap)
+  ALL: n=285 rho=0.85 [0.81,0.87] | game p95/C40 median 0.73 | share game MAX > C40 0.04
+  WR: n=64 rho=0.64 [0.47,0.75] | game p95/C40 median 0.82 | share game MAX > C40 0.08
+  DB: n=68 rho=0.21 [-0.05,0.44] | game p95/C40 median 0.75 | share game MAX > C40 0.04
+  DL: n=70 rho=0.63 [0.47,0.74] | game p95/C40 median 0.67 | share game MAX > C40 0.01
+  OL: n=63 rho=0.14 [-0.11,0.37] | game p95/C40 median 0.56 | share game MAX > C40 0.00
+  TE: n=20 rho=0.41 [-0.13,0.77] | game p95/C40 median 0.76 | share game MAX > C40 0.05
+
+== F. Braking transfer: Spearman (bootstrap 95% CI)
+  d05 combine max -> game p90 clean ALL: n=337 rho=0.40 [0.30,0.48]
+  d05 combine max -> game p90 clean WR: n=70 rho=-0.03 [-0.28,0.23]
+  d05 combine max -> game p90 clean DB: n=79 rho=-0.04 [-0.25,0.18]
+  d05 combine max -> game p90 clean DL: n=88 rho=0.39 [0.21,0.55]
+  d05 combine max -> game p90 clean OL: n=77 rho=-0.19 [-0.40,0.01]
+  d05 combine max -> game p90 clean TE: n=23 rho=0.43 [0.00,0.73]
+  SG7 peak combine max -> game p90 clean ALL: n=337 rho=0.37 [0.27,0.46]
+  SG7 peak combine max -> game p90 clean WR: n=70 rho=-0.05 [-0.28,0.19]
+  SG7 peak combine max -> game p90 clean DB: n=79 rho=-0.06 [-0.28,0.17]
+  SG7 peak combine max -> game p90 clean DL: n=88 rho=0.37 [0.19,0.53]
+  SG7 peak combine max -> game p90 clean OL: n=77 rho=-0.06 [-0.28,0.18]
+  SG7 peak combine max -> game p90 clean TE: n=23 rho=0.41 [-0.04,0.73]
+  d05 combine max -> game median clean ALL: n=337 rho=0.16 [0.05,0.27]
+  d05 combine max -> game median clean WR: n=70 rho=-0.02 [-0.27,0.23]
+  d05 combine max -> game median clean DB: n=79 rho=-0.07 [-0.30,0.16]
+  d05 combine max -> game median clean DL: n=88 rho=0.47 [0.29,0.61]
+  d05 combine max -> game median clean OL: n=77 rho=-0.05 [-0.27,0.18]
+  d05 combine max -> game median clean TE: n=23 rho=0.37 [-0.03,0.67]
+  Drill-specific combine braking (max d05 in that drill) -> game p90 clean d05:
+   SHORT_SHUTTLE: n=116 rho=0.56 [0.43,0.67]
+   THREE_CONE_DRILL: n=109 rho=0.52 [0.37,0.65]
+   CURL_ROUTE: n=66 rho=0.13 [-0.12,0.36]
+   COMEBACK_ROUTE: n=62 rho=0.03 [-0.22,0.27]
+   BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL: n=79 rho=0.28 [0.05,0.46]
+   W_DRILL: n=79 rho=-0.12 [-0.35,0.11]
+   GAUNTLET_DRILL: n=169 rho=0.35 [0.21,0.48]
+   FORTY_YARD_DASH: n=285 rho=-0.33 [-0.43,-0.22]
+
+== G. Reliability
+  game braking (p90 clean d05) odd/even game_id: r=0.78, SB=0.88, n=328
+  game top speed p95 odd/even: r=0.97, SB=0.98, n=328
+  combine 40 max speed attempt1 vs 2: r=0.99, n=375
+  combine braking d05 SHORT_SHUTTLE vs THREE_CONE_DRILL: rho=0.41, n=121
+  combine braking d05 CURL_ROUTE vs COMEBACK_ROUTE: rho=0.31, n=98
+  combine braking d05 BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL vs W_DRILL: rho=-0.01, n=121
+  combine braking d05 POST_CORNER_ROUTE vs SLANT_ROUTE: rho=0.28, n=101
+  shuttle braking attempt1 vs 2: r=nan, n=42
