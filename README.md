@@ -1,7 +1,7 @@
 # NFL Big Data Bowl 2027 — Combine → NFL
 
-**Línea elegida:** *El Combine como instrumento: qué mide, qué no mide y cuándo el partido toma el relevo.*
-Ver [`analisis/40_linea_final.md`](analisis/40_linea_final.md).
+**Líneas finales:** L1 El Espejo (duelos WR–CB novato vs novato) · L2 La Migración (curvas de aprendizaje) · L3 La Bandada (OL como sistema).
+Ver [`analisis/70_lineas_finales.md`](analisis/70_lineas_finales.md).
 
 ## Estructura
 - `analisis/00`–`05`: reglamento, auditoría de datos, revisión de papers (NFL Combine, deportes, otros dominios)
