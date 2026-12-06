@@ -1,18 +1,20 @@
 import duckdb, numpy as np
+import sys, os, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from paths import raw, interim
 con=duckdb.connect()
-con.sql("create table cr as select * from 'combine_results.csv'")
+con.sql(f"create table cr as select * from '{raw('combine_results.csv')}'")
 # combine derived kinematics
-con.sql("""create table ck as
-with t as (select nfl_id, combine_position cpos, drill_type, drill_name, event_id, attempt, time, s, dir from read_csv_auto('combine_tracking.csv', types={'event_id':'VARCHAR'}) join cr using(nfl_id) where entity_type='PLAYER'),
+con.sql(f"""create table ck as
+with t as (select nfl_id, combine_position cpos, drill_type, drill_name, event_id, attempt, time, s, dir from read_csv_auto('{raw('combine_tracking.csv')}', types={{'event_id':'VARCHAR'}}) join cr using(nfl_id) where entity_type='PLAYER'),
 d as (select *, (lead(s) over w - lag(s) over w)/0.2 as alon,
   ((( (lead(dir) over w - lag(dir) over w) + 540) % 360) - 180)*pi()/180/0.2 as yaw
   from t window w as (partition by event_id, nfl_id, attempt order by time))
 select *, s*yaw as alat from d where alon is not null""")
 print(con.sql("select drill_type, count(*), quantile_cont(abs(alat),0.99) alat99, quantile_cont(alon,0.99) acc99, quantile_cont(-alon,0.99) dec99, max(s) from ck group by 1 order by 1").df())
-con.sql("""create table gk as
-with g as (select game_id from 'games.csv' where season_type='REG'),
+con.sql(f"""create table gk as
+with g as (select game_id from '{raw('games.csv')}' where season_type='REG'),
 p as (select nfl_id, combine_position cpos from cr where combine_position in ('WR','DB')),
-t as (select x.game_id, play_id, nfl_id, cpos, time, s, dir, event from read_csv_auto(['game_tracking_2024.csv','game_tracking_2025.csv'], nullstr='NA', union_by_name=true) x join p using(nfl_id) where x.game_id in (select game_id from g)),
+t as (select x.game_id, play_id, nfl_id, cpos, time, s, dir, event from read_csv_auto(['{raw('game_tracking_2024.csv')}','{raw('game_tracking_2025.csv')}'], nullstr='NA', union_by_name=true) x join p using(nfl_id) where x.game_id in (select game_id from g)),
 sn as (select game_id, play_id, nfl_id, min(time) ts from t where event='ball_snap' group by all),
 d as (select t.*, (lead(s) over w - lag(s) over w)/0.2 as alon,
   ((( (lead(dir) over w - lag(dir) over w) + 540) % 360) - 180)*pi()/180/0.2 as yaw
@@ -42,4 +44,4 @@ for pos in ['WR','DB']:
   for a,b in [('c_vmax','g_vmax'),('c_lat_mid','g_lat_mid'),('c_lat_hi','g_lat_hi'),('c_dec','g_dec'),('c_acc','g_acc')]:
     x=mm[[a,b]].dropna(); print(f"  {a}->{b}: n={len(x)} r={x.corr().iloc[0,1]:.2f}  medC={x[a].median():.2f} medG={x[b].median():.2f} share G>C={np.mean(x[b]>x[a]):.2f}")
   print("  combine frames with s>=6&|alat|>=4 median per player:", mm.c_n_hilat.median(), " game share:", mm.g_share_hilat.median())
-m.to_csv('/private/tmp/claude-501/-Users-santiagofernandezdelcastillo-Downloads-NFL-DATA-BOWL/ace459c2-8773-4865-8a24-483610d2eef2/scratchpad/env_firstlook.csv', index=False)
+m.to_csv(interim('env_firstlook.csv'), index=False)

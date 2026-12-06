@@ -1,9 +1,11 @@
 import numpy as np, pandas as pd, duckdb
 from scipy.stats import spearmanr
-S='/private/tmp/claude-501/-Users-santiagofernandezdelcastillo-Downloads-NFL-DATA-BOWL/ace459c2-8773-4865-8a24-483610d2eef2/scratchpad/'
-R=S+'redteam/'
+import sys, os, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from paths import INTERIM, interim
+S=INTERIM.as_posix()+'/'  # caches written by prep.py
+R=interim('','redteam')+'/'  # redteam parquet outputs
 rng=np.random.default_rng(11)
-out=open(R+'r3_out.txt','w')
+out=open(pathlib.Path(__file__).with_name('r3_out.txt'),'w')
 def P(*a): print(*a); print(*a,file=out)
 def boot(x,y,B=1000):
     x=np.asarray(x);y=np.asarray(y);n=len(x)

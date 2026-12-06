@@ -1,14 +1,16 @@
 # Quick probe for recommendation: WR speed capacity / utilisation vs separation, by route family
 import numpy as np, pandas as pd, duckdb
 from scipy.stats import spearmanr
-S='/private/tmp/claude-501/-Users-santiagofernandezdelcastillo-Downloads-NFL-DATA-BOWL/ace459c2-8773-4865-8a24-483610d2eef2/scratchpad/'
-R=S+'redteam/'; rng=np.random.default_rng(3)
-out=open(R+'r4_out.txt','w')
+import sys, os, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from paths import INTERIM, interim
+S=INTERIM.as_posix()+'/'  # caches written by prep.py
+R=interim('','redteam')+'/'  # redteam parquet outputs; rng=np.random.default_rng(3)
+out=open(pathlib.Path(__file__).with_name('r4_out.txt'),'w')
 def P(*a): print(*a); print(*a,file=out)
 c=duckdb.connect()
 pp=c.sql(f"""select game_id,play_id,nfl_id,route_ran,team_coverage_man_zone mz,try_cast(separation_at_pass_forward as double) sep,lined_up_position lu
- from '{S}pilots/pp.parquet' where route_ran is not null and route_ran<>'NA' and play_nullified_by_penalty is distinct from 'Y'
- and game_id in (select game_id from '{S}pilots/g.parquet' where season_type='REG')""").df()
+ from '{S}pp.parquet' where route_ran is not null and route_ran<>'NA' and play_nullified_by_penalty is distinct from 'Y'
+ and game_id in (select game_id from '{S}g.parquet' where season_type='REG')""").df()
 pp=pp.dropna(subset=['sep'])
 M=pd.read_parquet(R+'M.parquet'); M['forty']=pd.to_numeric(M.forty,errors='coerce'); M['wt']=pd.to_numeric(M.wt,errors='coerce')
 W=M[M.cpos=='WR'].copy()

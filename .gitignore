@@ -5,3 +5,4 @@ nfl-big-data-bowl-2027/
 *.pdf
 __pycache__/
 .DS_Store
+data/

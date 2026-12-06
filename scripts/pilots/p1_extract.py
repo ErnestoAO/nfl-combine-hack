@@ -1,3 +1,6 @@
+import sys, os, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from paths import INTERIM
+os.chdir(INTERIM)  # caches written by prep.py live here
 import duckdb, numpy as np, pandas as pd
 c=duckdb.connect()
 def wrap(a): return (a+180)%360-180

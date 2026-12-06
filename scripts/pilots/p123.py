@@ -1,3 +1,6 @@
+import sys, os, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from paths import INTERIM
+os.chdir(INTERIM)  # caches written by prep.py live here
 import numpy as np, pandas as pd, duckdb
 from scipy.stats import spearmanr
 rng=np.random.default_rng(0)

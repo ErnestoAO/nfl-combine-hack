@@ -1,12 +1,14 @@
 import duckdb, numpy as np, pandas as pd
 from scipy.stats import spearmanr
-S='/private/tmp/claude-501/-Users-santiagofernandezdelcastillo-Downloads-NFL-DATA-BOWL/ace459c2-8773-4865-8a24-483610d2eef2/scratchpad/'
-R=S+'redteam/'
+import sys, os, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from paths import INTERIM, interim
+S=INTERIM.as_posix()+'/'  # caches written by prep.py
+R=interim('','redteam')+'/'  # redteam parquet outputs
 rng=np.random.default_rng(7)
 ck=pd.read_parquet(R+'ck.parquet')
 c=duckdb.connect()
-cr=c.sql(f"select nfl_id, combine_position cpos, combine_weight wt, forty from '{S}pilots/cr.parquet'").df()
-out=open(R+'r2_out.txt','w')
+cr=c.sql(f"select nfl_id, combine_position cpos, combine_weight wt, forty from '{S}cr.parquet'").df()
+out=open(pathlib.Path(__file__).with_name('r2_out.txt'),'w')
 def P(*a):
     print(*a); print(*a,file=out)
 

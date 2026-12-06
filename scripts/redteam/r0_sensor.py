@@ -1,6 +1,8 @@
 # Sensor/smoothing invariance check: vendor s vs position-derived speed, both domains
 import duckdb, numpy as np, pandas as pd
-S='/private/tmp/claude-501/-Users-santiagofernandezdelcastillo-Downloads-NFL-DATA-BOWL/ace459c2-8773-4865-8a24-483610d2eef2/scratchpad/'
+import sys, os, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from paths import INTERIM, interim
+S=INTERIM.as_posix()+'/'  # caches written by prep.py
 c=duckdb.connect()
 ct=c.sql(f"select event_id||'-'||attempt k, drill_type, time, x,y,s,a,dis from '{S}ct.parquet' where entity_type='PLAYER' order by k,time").df()
 gt=c.sql(f"select game_id||'-'||play_id||'-'||nfl_id k, time,x,y,s,a,dis from '{S}gt.parquet' where game_id % 7 = 0 order by k,time").df()

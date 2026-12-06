@@ -11,3 +11,17 @@ Ver [`analisis/70_lineas_finales.md`](analisis/70_lineas_finales.md).
 - `analisis/40`: línea final (versión conservadora)
 - `analisis/60`: **ideas locas** (duelos novato vs novato, peces, palomas, cigüeñas, rotación, causalidad…)
 - `scripts/`: pilotos exploratorios (no finales). Requieren los CSV de Kaggle en `nfl-big-data-bowl-2027/` (no incluidos).
+
+## Datos y cómo correr los scripts
+1. Descarga los 9 CSV de [Kaggle](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data) y descomprímelos en `nfl-big-data-bowl-2027/` en la raíz del repo (está en `.gitignore`). Si los tienes en otro lado: `export BDB_DATA=/ruta/a/los/csv`.
+2. Dependencias: `pip install duckdb pandas numpy scipy pyarrow`.
+3. Las rutas salen de [`scripts/paths.py`](scripts/paths.py); los scripts corren desde cualquier carpeta. Los caches Parquet y salidas intermedias van a `data/interim/` (ignorado; cámbialo con `BDB_INTERIM`). Los `r*_out.txt` del equipo rojo se escriben junto a sus scripts.
+4. Orden:
+   ```bash
+   python scripts/pilots/prep.py          # CSV -> Parquet (una vez)
+   python scripts/pilots/p1_extract.py    # quiebres Combine/NFL, velocidad máxima
+   python scripts/pilots/p123.py          # luego p2.py, p4.py, p4b.py (independientes)
+   python scripts/redteam/r0_sensor.py    # independiente
+   python scripts/redteam/r1_kin.py       # pipeline cinemático común -> r2_verify.py -> r3_more.py, r4_sep.py
+   python scripts/envelope/env.py         # lee los CSV directo; luego env2.py
+   ```

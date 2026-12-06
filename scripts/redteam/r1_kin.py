@@ -1,8 +1,10 @@
 # Identical kinematic pipeline for Combine and game: x,y -> SG filter -> speed, a_lon, sustained decel.
 import duckdb, numpy as np, pandas as pd
 from scipy.signal import savgol_filter
-S='/private/tmp/claude-501/-Users-santiagofernandezdelcastillo-Downloads-NFL-DATA-BOWL/ace459c2-8773-4865-8a24-483610d2eef2/scratchpad/'
-R=S+'redteam/'
+import sys, os, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from paths import INTERIM, interim
+S=INTERIM.as_posix()+'/'  # caches written by prep.py
+R=interim('','redteam')+'/'  # redteam parquet outputs
 c=duckdb.connect()
 DT=0.1
 
@@ -30,7 +32,7 @@ def kin(d, w, tag):
 
 # ---------- Combine
 ct=c.sql(f"""select t.nfl_id, r.combine_position cpos, r.combine_weight wt, drill_type, drill_name, event_id||'-'||attempt k, time, x, y, s
- from '{S}ct.parquet' t join '{S}pilots/cr.parquet' r using(nfl_id) where entity_type='PLAYER' order by k, time""").df()
+ from '{S}ct.parquet' t join '{S}cr.parquet' r using(nfl_id) where entity_type='PLAYER' order by k, time""").df()
 ct['gid']=pd.factorize(ct.k)[0]
 for w,tag in [(7,''),(11,'h')]: ct=kin(ct,w,tag)
 # vendor-based (as in env.py)
@@ -41,7 +43,7 @@ ct.to_parquet(R+'ck.parquet')
 print('combine frames',len(ct))
 
 # ---------- Game (REG only), with events/windows
-gt=c.sql(f"""select t.game_id, t.play_id, t.nfl_id, t.time, t.x, t.y, t.s, t.event from '{S}pilots/gt.parquet' t
+gt=c.sql(f"""select t.game_id, t.play_id, t.nfl_id, t.time, t.x, t.y, t.s, t.event from '{S}gt.parquet' t
  order by game_id, play_id, nfl_id, time""").df()
 gt['gid']=pd.factorize(pd.MultiIndex.from_arrays([gt.game_id.values,gt.play_id.values,gt.nfl_id.values]))[0] if False else \
     (gt[['game_id','play_id','nfl_id']].ne(gt[['game_id','play_id','nfl_id']].shift()).any(axis=1)).cumsum().values-1
