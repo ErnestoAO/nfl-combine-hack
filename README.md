@@ -10,11 +10,12 @@ Ver [`analisis/70_lineas_finales.md`](analisis/70_lineas_finales.md).
 - `analisis/30`–`31`: equipo rojo con verificación y panel de jueces simulado
 - `analisis/40`: línea final (versión conservadora)
 - `analisis/60`: **ideas locas** (duelos novato vs novato, peces, palomas, cigüeñas, rotación, causalidad…)
+- `eda/01_eda.ipynb`: EDA ejecutada (cohorte, mediciones, tracking del Combine y de partido, outcomes, transferencia de velocidad, factibilidad de duelos WR–CB). Solo agregados y gráficas.
 - `scripts/`: pilotos exploratorios (no finales). Requieren los CSV de Kaggle en `nfl-big-data-bowl-2027/` (no incluidos).
 
 ## Datos y cómo correr los scripts
 1. Descarga los 9 CSV de [Kaggle](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data) y descomprímelos en `nfl-big-data-bowl-2027/` en la raíz del repo (está en `.gitignore`). Si los tienes en otro lado: `export BDB_DATA=/ruta/a/los/csv`.
-2. Dependencias: `pip install duckdb pandas numpy scipy pyarrow`.
+2. Dependencias: `pip install duckdb pandas numpy scipy pyarrow matplotlib jupyter`.
 3. Las rutas salen de [`scripts/paths.py`](scripts/paths.py); los scripts corren desde cualquier carpeta. Los caches Parquet y salidas intermedias van a `data/interim/` (ignorado; cámbialo con `BDB_INTERIM`). Los `r*_out.txt` del equipo rojo se escriben junto a sus scripts.
 4. Orden:
    ```bash
