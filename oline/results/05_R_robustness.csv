@@ -1,0 +1,10 @@
+test,x,y,control,within,n,rho,ci_lo,ci_hi,p
+"R pick, all",pick,ppp_oe,none,pos,65,0.34,0.08,0.57,0.0057
+"R pick, drafted only",pick,ppp_oe,none,pos,63,0.37,0.1,0.57,0.003
+"R pick, within team",pick,ppp_oe,none,team,53,0.43,0.2,0.62,0.0013
+R log pick,lpick,ppp_oe,none,pos,65,0.31,0.05,0.56,0.0116
+R pick | snaps,pick,ppp_oe,snaps,pos,65,0.21,-0.06,0.47,0.0936
+"R pick, T only",pick,ppp_oe,none,T,29,0.41,,,0.0287
+"R pick, G only",pick,ppp_oe,none,G,28,0.14,,,0.4812
+R team share of variance: depth10_oe,team,depth10_oe,,,53,0.78,,,
+R team share of variance: ppp_oe,team,ppp_oe,,,53,0.55,,,

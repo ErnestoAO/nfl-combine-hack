@@ -1,0 +1,4 @@
+game_feature,outcome,n,rho,ci_lo,ci_hi
+set_depth,ppp_oe (lower = better),70,0.41,0.2,0.59
+set_lat,ppp_oe (lower = better),70,-0.26,-0.47,-0.01
+set_speed,ppp_oe (lower = better),70,0.26,0.01,0.49

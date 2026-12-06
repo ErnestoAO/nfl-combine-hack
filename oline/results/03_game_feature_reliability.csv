@@ -1,0 +1,4 @@
+feature,n_players,split_half,sb
+set_depth,66,0.9,0.95
+set_lat,66,0.76,0.87
+set_speed,66,0.92,0.96

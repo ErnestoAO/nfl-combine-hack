@@ -6,3 +6,6 @@ nfl-big-data-bowl-2027/
 __pycache__/
 .DS_Store
 data/
+
+# Tablas agregadas del proyecto O-line (sin nombres, sin datos por jugada)
+!oline/results/*.csv

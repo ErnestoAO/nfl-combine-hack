@@ -1,0 +1,3 @@
+term,per_unit,effect_on_ppp_oe,ci_lo,ci_hi,duels,ol_players
+arm_gap,1 inch arm,0.0013,-0.0044,0.0061,5774,82
+wt_gap,1 lb weight,-0.0,-0.0004,0.0004,5774,82

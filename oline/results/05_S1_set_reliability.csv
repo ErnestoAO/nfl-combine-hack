@@ -1,0 +1,4 @@
+feature,n_players,split_half,sb
+depth05_oe,62,0.68,0.81
+depth10_oe,62,0.69,0.82
+lat10_oe,62,0.65,0.78

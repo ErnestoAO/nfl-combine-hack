@@ -1,0 +1,4 @@
+outcome,n_players,split_half_r,spearman_brown
+ppp,62,0.77,0.87
+ppp_oe,62,0.51,0.68
+pr,62,0.6,0.75

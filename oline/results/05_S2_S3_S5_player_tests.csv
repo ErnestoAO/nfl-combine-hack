@@ -1,0 +1,21 @@
+test,x,y,control,within,n,rho,ci_lo,ci_hi,p,q_bh_S5
+S2,depth05_oe,ppp_oe,none,pos,65,0.42,0.21,0.61,0.0004,
+S2,depth10_oe,ppp_oe,none,pos,65,0.5,0.3,0.67,0.0,
+S2,lat10_oe,ppp_oe,none,pos,65,-0.4,-0.59,-0.17,0.0011,
+S2 within team,depth05_oe,ppp_oe,none,team,53,0.0,-0.25,0.26,0.9799,
+S2 within team,depth10_oe,ppp_oe,none,team,53,0.17,-0.1,0.42,0.2266,
+S2 +weight,depth05_oe,ppp_oe,weight,pos,65,0.41,0.2,0.62,0.0007,
+S2 +weight,depth10_oe,ppp_oe,weight,pos,65,0.48,0.28,0.66,0.0001,
+S3 pick alone,pick,ppp_oe,none,pos,65,0.34,0.08,0.57,0.0057,
+S3 pick | depth10,pick,ppp_oe,depth10_oe,pos,65,0.37,0.13,0.59,0.0029,
+S3 pick | all set style,pick,ppp_oe,"depth05_oe,depth10_oe,lat10_oe",pos,65,0.35,0.1,0.57,0.0052,
+S3 depth10 | pick,depth10_oe,ppp_oe,pick,pos,65,0.51,0.31,0.68,0.0,
+S5 -> depth10,pick,depth10_oe,none,pos,65,0.04,-0.22,0.29,0.7385,0.942
+S5 -> depth10,weight,depth10_oe,none,pos,65,-0.15,-0.38,0.1,0.237,0.471
+S5 -> depth10,arm,depth10_oe,none,pos,65,-0.0,-0.28,0.27,0.9721,0.972
+S5 -> depth10,forty,depth10_oe,none,pos,52,0.03,-0.23,0.29,0.8371,0.942
+S5 -> depth10,ten_yd_split,depth10_oe,none,pos,52,0.27,0.0,0.49,0.057,0.466
+S5 -> depth10,short_shuttle,depth10_oe,none,pos,34,-0.28,-0.51,0.01,0.1035,0.466
+S5 -> depth10,three_cone,depth10_oe,none,pos,30,-0.21,-0.5,0.17,0.2617,0.471
+S5 -> depth10,ngs_athleticism_score,depth10_oe,none,pos,65,-0.12,-0.34,0.11,0.3351,0.503
+S5 -> depth10,age,depth10_oe,none,pos,65,-0.15,-0.4,0.11,0.2465,0.471
