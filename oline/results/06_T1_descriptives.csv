@@ -1,0 +1,2 @@
+rule,pair_plays,pairs,pairs_ge30,heading_lag_at_window_edge,lat_lag_valid_share,median_peak_r,share_clear_leader,median_abs_lag_s,p90_abs_lag_s,median_onset_gap_s,median_seam_widening_yd,pressure_rate
+lateral gap 0.8-2.5 yd (all pairs qualify),5957,50,20,0.34,0.65,0.94,0.55,0.33,0.78,0.2,0.46,0.132

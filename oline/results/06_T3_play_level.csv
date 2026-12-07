@@ -1,0 +1,7 @@
+x,y,n,rho,p
+onset_gap,pres_pair,5925,0.036,0.006
+onset_gap,oe_pair,5903,0.059,0.0
+seam,pres_pair,5957,0.079,0.0
+seam,oe_pair,5935,0.208,0.0
+|lag|,pres_pair,3871,0.006,0.7084
+|lag|,oe_pair,3858,0.068,0.0

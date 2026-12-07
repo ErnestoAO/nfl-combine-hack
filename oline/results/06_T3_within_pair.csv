@@ -1,0 +1,3 @@
+check,x,n,rho,p
+within pair,onset_gap,5925,0.04,0.0022
+within pair,seam,5957,0.048,0.0002

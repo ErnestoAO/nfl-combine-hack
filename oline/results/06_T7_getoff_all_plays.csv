@@ -1,0 +1,9 @@
+test,n,rho,ci_lo,ci_hi,p,x,y,control
+reliability on_oe,62,0.7,,,,,,
+get-off vs pressure,66,-0.23,-0.43,-0.0,0.0636,on_oe,ppp_oe,none
+get-off vs pressure | pick,66,-0.28,-0.46,-0.05,0.0245,on_oe,ppp_oe,pick
+slide disp_1s -> get-off,66,-0.16,-0.41,0.1,0.2099,disp_1s,on_oe,weight
+slide disp_1s -> get-off | pick,66,-0.15,-0.42,0.1,0.223,disp_1s,on_oe,"weight,pick"
+"slide disp_1s -> get-off, no C",58,-0.19,-0.46,0.08,0.1522,disp_1s,on_oe,weight
+slide peak_acc -> get-off,66,-0.14,-0.36,0.11,0.2728,peak_acc,on_oe,weight
+slide disp_1s -> pressure,66,-0.0,-0.26,0.26,0.9738,disp_1s,ppp_oe,weight

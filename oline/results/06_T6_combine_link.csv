@@ -1,0 +1,37 @@
+test,x,y,control,n,rho,ci_lo,ci_hi,p,q_bh
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE,disp_1s,on_delay,weight,30,-0.62,-0.82,-0.33,0.0004,0.014
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE | +pick,disp_1s,on_delay,"weight,pick",30,-0.6,-0.82,-0.33,0.0008,0.014
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE | no C,disp_1s,on_delay,weight,23,-0.56,-0.84,-0.17,0.007,0.084
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE,t_to_peak,lag,weight,30,-0.44,-0.7,-0.1,0.0184,0.166
+PASS_RUSH_DROP | no C,peak_acc,on_delay,weight,22,0.47,-0.18,0.75,0.0311,0.176
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE | +pick,peak_acc,on_delay,"weight,pick",30,-0.41,-0.68,-0.08,0.0314,0.176
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE | no C,peak_acc,on_delay,weight,23,-0.44,-0.76,-0.02,0.0381,0.176
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE,peak_acc,on_delay,weight,30,-0.38,-0.65,-0.04,0.0392,0.176
+PASS_RUSH_DROP,peak_acc,on_delay,weight,29,0.34,-0.07,0.6,0.08,0.32
+PASS_RUSH_DROP | +pick,peak_acc,on_delay,"weight,pick",29,0.32,-0.11,0.6,0.1083,0.39
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE | no C,t_to_peak,on_delay,weight,23,-0.34,-0.7,0.15,0.1251,0.409
+PASS_PRO-MIRROR_DRILL,disp_1s,lag,weight,30,0.28,-0.08,0.61,0.1374,0.412
+PASS_PRO-MIRROR_DRILL,t_to_peak,lag,weight,30,-0.27,-0.52,0.1,0.164,0.454
+PASS_PRO-MIRROR_DRILL,t_to_peak,on_delay,weight,30,-0.25,-0.57,0.13,0.1854,0.477
+PASS_PRO-MIRROR_DRILL | no C,t_to_peak,on_delay,weight,23,-0.28,-0.67,0.25,0.2116,0.493
+PASS_RUSH_DROP | no C,disp_1s,on_delay,weight,22,0.27,-0.23,0.63,0.2281,0.493
+PASS_PRO-MIRROR_DRILL | no C,disp_1s,on_delay,weight,23,0.27,-0.27,0.67,0.2327,0.493
+PASS_PRO-MIRROR_DRILL | +pick,t_to_peak,on_delay,"weight,pick",30,-0.21,-0.53,0.16,0.2831,0.566
+PASS_RUSH_DROP,t_to_peak,lag,weight,29,0.19,-0.17,0.52,0.3223,0.611
+PASS_PRO-MIRROR_DRILL,peak_acc,on_delay,weight,30,0.18,-0.22,0.52,0.3575,0.644
+PASS_PRO-MIRROR_DRILL | no C,peak_acc,on_delay,weight,23,0.19,-0.29,0.6,0.3939,0.675
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE,peak_acc,lag,weight,30,-0.14,-0.49,0.28,0.4659,0.762
+PASS_RUSH_DROP,disp_1s,on_delay,weight,29,-0.13,-0.53,0.3,0.5063,0.769
+PASS_PRO-MIRROR_DRILL,disp_1s,on_delay,weight,30,0.12,-0.24,0.46,0.5217,0.769
+PASS_PRO-MIRROR_DRILL,peak_acc,lag,weight,30,0.12,-0.25,0.45,0.5358,0.769
+PASS_RUSH_DROP | +pick,t_to_peak,on_delay,"weight,pick",29,-0.12,-0.49,0.33,0.5639,0.769
+PASS_RUSH_DROP,t_to_peak,on_delay,weight,29,-0.11,-0.48,0.34,0.5808,0.769
+PASS_RUSH_DROP | +pick,disp_1s,on_delay,"weight,pick",29,-0.11,-0.5,0.33,0.5984,0.769
+PASS_PRO-MIRROR_DRILL | +pick,peak_acc,on_delay,"weight,pick",30,0.09,-0.35,0.46,0.6374,0.786
+PASS_RUSH_DROP,peak_acc,lag,weight,29,0.09,-0.32,0.41,0.6549,0.786
+PASS_RUSH_DROP,disp_1s,lag,weight,29,0.07,-0.32,0.46,0.7084,0.805
+PASS_RUSH_DROP | no C,t_to_peak,on_delay,weight,22,0.08,-0.43,0.66,0.7153,0.805
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE,disp_1s,lag,weight,30,-0.05,-0.38,0.28,0.7859,0.857
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE | +pick,t_to_peak,on_delay,"weight,pick",30,-0.04,-0.44,0.36,0.8545,0.905
+PASS_PRO-MIRROR_DRILL | +pick,disp_1s,on_delay,"weight,pick",30,0.02,-0.36,0.42,0.9012,0.927
+FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE,t_to_peak,on_delay,weight,30,-0.0,-0.37,0.38,0.983,0.983

@@ -18,6 +18,7 @@ Do Combine measurables or Combine drill tracking tell us which rookie offensive 
 | B | Adjacent OL pairs (L3) | ≥ 30 pairs with ≥ 30 snaps | 20 pairs (strict rule) | NO-GO |
 | S | Set style: player trait or scheme/symptom? (05) | holds within team | stable (0.68) and ρ +0.50 with pressure, but **≈ 0 within team** and deeper-than-usual plays have more pressure for **every** player | scheme + symptom, not a trait |
 | R | Robustness of pick → pressure (05) | survives checks | drafted only 0.37, within team **0.43**, log pick 0.31; tackles 0.41, guards 0.14; **0.21 (n.s.) once snaps are controlled** | robust, but tied to playing time |
+| L3 core | Lag between adjacent OL, start-time gaps, seam, traffic wave, Combine link (06) | lag reliable ≥ 0.5; wave beats shuffled null; Combine link survives full sample | heading lag degenerate (34% at window edge); lateral lag reliability 0.28; no wave (0.58 vs null 0.72); slide drill → start time −0.62 on 30 players **but −0.16 (n.s.) on all 66** | NO-GO (confirmed) |
 
 ## 2b. Conclusions and insights (read this if nothing else)
 1. **The Combine does not see pass protection; the draft does.** No measurable or drill predicts pressure allowed within position. Draft slot predicts it (ρ ≈ +0.35), and the signal holds among drafted players only and **within the same team** (ρ +0.43) — so it is not "good teams draft early and protect better". It is concentrated in **tackles** (ρ +0.41; guards 0.14).
@@ -26,14 +27,15 @@ Do Combine measurables or Combine drill tracking tell us which rookie offensive 
 4. **Deep pass sets are a symptom, not a style.** Players who set deeper allow more pressure (ρ +0.50), but within a team the link vanishes (ρ 0.00–0.17), and within a player, plays where he is deeper than his own norm already at 0.5 s carry more pressure (ρ +0.29; positive for 65/65 players). Depth = being driven back + scheme. Set style is also unrelated to pick or any measurable.
 5. **Duels:** a pressure-based OL-vs-DL rating is noise (0.03). A geometric one (how deep the rusher gets past the blocker's snap spot) is half-way stable (0.39 → 0.56 corrected) and tracks pressure (ρ 0.40 per duel) — the only promising OL tracking metric found so far.
 6. **Drills don't transfer** to the first second of game pass sets (nothing survives BH), even though game sets are very stable (0.76–0.92). The Combine OL drills measure something, but not what shows up in pass pro.
-7. **For the submission:** the O-line is best used as a supporting chapter for *trait pricing* ("for OL, the market knows something the Combine numbers don't"), not as the lead line. If pursued, the next step is a team-adjusted **rusher-penetration rating** with shrinkage.
+7. **L3 core is a NO-GO too.** Linemen's headings barely change, so pigeon-style heading lag can't be measured (a third of peaks sit at the window edge). Lateral-velocity lag is not a stable trait (0.28). There is no traffic wave: start times along a chain are *less* ordered than shuffled ones. One real but small play-level effect: when two adjacent rookies start their sets ≥ 0.3 s apart, pressure rises from 10.6% to ~15.5% (holds within the same pair). The one Combine link (slide drill → earlier start, ρ −0.62 on 30 players) **did not replicate** on all 66 linemen (−0.16) — a small-sample false lead.
+8. **For the submission:** the O-line is best used as a supporting chapter for *trait pricing* ("for OL, the market knows something the Combine numbers don't"), not as the lead line. If pursued, the next step is a team-adjusted **rusher-penetration rating** with shrinkage.
 
 ## 2c. Repo ideas tested here (explicit mapping)
 | Repo idea | Where it is written | What was actually run | Not run yet |
 | --- | --- | --- | --- |
-| **L3 La Bandada** — mirror lag between adjacent OL, traffic-wave amplification, link to pressure | `analisis/70_lineas_finales.md` L3; `analisis/60_ideas_locas.md` §2b, §7 | gate only (04): 20 pairs ≥ 30 snaps (strict) / 31 (loose); zero-lag lateral-velocity sync + its reliability (0.63, 14 pairs) and link to pressure (−0.31, n.s.) | the lag itself (computed, never analyzed), Nagy-style heading lag with sub-frame peak, traffic-wave amplification, Combine link |
+| **L3 La Bandada** — mirror lag between adjacent OL, traffic-wave amplification, link to pressure | `analisis/70_lineas_finales.md` L3; `analisis/60_ideas_locas.md` §2b, §7 | 04: gate (20 pairs ≥ 30 snaps; the earlier 31 came from a looser rule) and zero-lag sync. **06: full core** — Nagy heading lag (degenerate), lateral lag (reliability 0.28), start-time gap and seam vs pressure, traffic wave vs shuffled null, Combine link with full-sample replication | — |
 | **OL–DL rookie duels** (7,449 plays, 76 OL, 116 DL in the repo count) | `analisis/60_ideas_locas.md` | 02: own duel rule (5,774 duels), ridge ratings on pressure (0.03) and on rusher penetration (0.39), reach gap | Bradley–Terry with Combine differences as covariates; slide vs get-off term |
-| **X7 Traffic waves** | `analisis/60_ideas_locas.md` §7 | — | everything |
+| **X7 Traffic waves** | `analisis/60_ideas_locas.md` §7 | 06 T5: 1,143 chains of ≥ 3 rookies; no propagation (observed 0.58 vs shuffled 0.72) | — |
 | **Red-team OL transfer** (top speed 0.14, braking −0.19, mirror-drill braking −0.02) | `analisis/30_red_team.md`, `scripts/redteam/r3_out.txt` | not rerun; 03 extends it to drill → first-second pass set (null) | — |
 | **P1 Tracking beyond draft slot** | `analisis/80_research_ideas.md` | 01 + 05 (pick baseline, robustness) | formal CV / permutation model |
 
@@ -70,6 +72,7 @@ python oline/src/02_duels.py          # A, A' (+ geometric duel outcome)
 python oline/src/03_drill_transfer.py # C, C'
 python oline/src/04_line_pairs.py     # B
 python oline/src/05_what_teams_see.py # S, R (set style vs scheme, pick robustness)
+python oline/src/06_l3_core.py        # L3 core: lag, start-time gaps, seam, traffic wave, Combine link
 ```
 Paths come from `scripts/paths.py` (`BDB_DATA`, `BDB_INTERIM`). Helpers in `oline/src/common.py`.
 
@@ -94,3 +97,4 @@ Paths come from `scripts/paths.py` (`BDB_DATA`, `BDB_INTERIM`). Helpers in `olin
 ## 9. Findings log (append; newest last)
 - 2026-12-05 — Built caches; K1 run; duel counts pass, pressure-based duel rating unstable (0.03), penetration-based 0.39; reach gap null; drill transfer null after BH; set depth ↔ pressure +0.41; strict adjacent pairs 20 (L3 fails).
 - 2026-12-05 — Full rerun 00–05 reproduces all numbers. 05: set depth OE reliable 0.68 but ~0 within team and a within-play symptom; pick effect robust (drafted only, within team 0.43, tackles) but drops to 0.21 n.s. controlling snaps. Team share of variance: set depth 0.78, pressure OE 0.55.
+- 2026-12-06 — 06 L3 core: heading lag degenerate for OL; lateral lag not a trait (0.28); no traffic wave; start-time gap ≥ 0.3 s between adjacent rookies → pressure 10.6% → ~15.5% (small, within-pair); slide-drill → start-time link (−0.62, n 30) did not replicate on 66 linemen (−0.16). Pair count corrected to 20 (31 was a looser rule). L3 NO-GO confirmed.

@@ -64,7 +64,7 @@ Fields: **Q** football question · **M** method · **G** go/no-go gate · **S** 
 - **Q** Which rookie linemen lag the line and open the gap to pressure, and could the Combine flag them?
 - **M** Mirror lag between adjacent cohort OL in pass pro; traffic-wave amplification; link to `pressure_allowed`.
 - **G** ≥ 30 adjacent pairs with ≥ 30 shared pass snaps.
-- **S** `TESTED-NO-GO` (strict adjacency) — 50 pairs, **20 with ≥ 30 snaps**, 15 with ≥ 100. Lateral-velocity sync is stable (split-half 0.63, 14 pairs) and leans toward less pressure (ρ −0.31, p 0.18) but n is too small. Looser rule (< 2.5 yd at snap) gave 31 pairs — passes by one, not robust.
+- **S** `TESTED-NO-GO` (core tested in `oline/src/06_l3_core.py`: heading lag degenerate for OL, lateral lag not stable 0.28, no traffic wave vs shuffled null, Combine link did not replicate on the full sample; small real effect: ≥ 0.3 s start gap between neighbours → pressure 10.6% → ~15.5%). Gate: — 50 pairs, **20 with ≥ 30 snaps**, 15 with ≥ 100. Lateral-velocity sync is stable (split-half 0.63, 14 pairs) and leans toward less pressure (ρ −0.31, p 0.18) but n is too small. Looser rule (< 2.5 yd at snap) gave 31 pairs — passes by one, not robust.
 - **E** `oline/src/04_line_pairs.py`, `oline/results/04_line_pairs.csv`, `oline/README.md`.
 
 ### OL — O-line project (Combine → pass protection)
@@ -113,7 +113,7 @@ Notes: Szekely R² 0.17 for snaps is the bar to beat. Drill skippers are not ran
 | X4 | Hidden athleticism | factor rotation | athletic factor drills miss but games show? | medium | `IDEA` |
 | X5 | Self-fulfilling prophecy | causal inference | do high picks get snaps because they are high picks? | medium, needs instrument | `IDEA` |
 | X6 | Sim-to-real gap | robotics (RMA) | how much does a skill degrade with opponents? | low, framing | `IDEA` |
-| X7 | Traffic waves | phantom jams | does one slow lineman's delay grow down the line? | medium | part of L3 |
+| X7 | Traffic waves | phantom jams | does one slow lineman's delay grow down the line? | medium | `TESTED-NO-GO` (06 T5) |
 | X8 | Movement "notes" | NMF on music | is each rep a mix of a few basic parts? | high | `IDEA` |
 | X9 | Behavior atlas | MotionMapper | full map of game movement types; which does the Combine cover? | medium | `IDEA` |
 | X10 | Decision timing | dPCA | when does the WR "decide" the break? | low | `IDEA` |
