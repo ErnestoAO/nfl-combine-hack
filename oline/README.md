@@ -28,6 +28,15 @@ Do Combine measurables or Combine drill tracking tell us which rookie offensive 
 6. **Drills don't transfer** to the first second of game pass sets (nothing survives BH), even though game sets are very stable (0.76–0.92). The Combine OL drills measure something, but not what shows up in pass pro.
 7. **For the submission:** the O-line is best used as a supporting chapter for *trait pricing* ("for OL, the market knows something the Combine numbers don't"), not as the lead line. If pursued, the next step is a team-adjusted **rusher-penetration rating** with shrinkage.
 
+## 2c. Repo ideas tested here (explicit mapping)
+| Repo idea | Where it is written | What was actually run | Not run yet |
+| --- | --- | --- | --- |
+| **L3 La Bandada** — mirror lag between adjacent OL, traffic-wave amplification, link to pressure | `analisis/70_lineas_finales.md` L3; `analisis/60_ideas_locas.md` §2b, §7 | gate only (04): 20 pairs ≥ 30 snaps (strict) / 31 (loose); zero-lag lateral-velocity sync + its reliability (0.63, 14 pairs) and link to pressure (−0.31, n.s.) | the lag itself (computed, never analyzed), Nagy-style heading lag with sub-frame peak, traffic-wave amplification, Combine link |
+| **OL–DL rookie duels** (7,449 plays, 76 OL, 116 DL in the repo count) | `analisis/60_ideas_locas.md` | 02: own duel rule (5,774 duels), ridge ratings on pressure (0.03) and on rusher penetration (0.39), reach gap | Bradley–Terry with Combine differences as covariates; slide vs get-off term |
+| **X7 Traffic waves** | `analisis/60_ideas_locas.md` §7 | — | everything |
+| **Red-team OL transfer** (top speed 0.14, braking −0.19, mirror-drill braking −0.02) | `analisis/30_red_team.md`, `scripts/redteam/r3_out.txt` | not rerun; 03 extends it to drill → first-second pass set (null) | — |
+| **P1 Tracking beyond draft slot** | `analisis/80_research_ideas.md` | 01 + 05 (pick baseline, robustness) | formal CV / permutation model |
+
 ## 3. Key finding (K1) — the quote to use
 > Within position, **no standard Combine measurable** (size, arms, hands, 40, jumps, agility, bench, NFL athleticism score) predicts how much pressure a rookie lineman allows — all bootstrap CIs cross zero after multiple-testing correction. **Draft slot does**: later picks allow more pressure (ρ = +0.33 [0.07, 0.56] on mean pressure probability; +0.36 [0.10, 0.59], q = 0.04 on pressure over expected). Measurables predict games started only through draft slot (all ≈ 0 once pick is controlled). Teams see something in linemen that the Combine numbers don't capture.
 

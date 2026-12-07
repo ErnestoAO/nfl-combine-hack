@@ -13,6 +13,7 @@ Ver [`analisis/70_lineas_finales.md`](analisis/70_lineas_finales.md).
 - `analisis/40`: línea final (versión conservadora)
 - `analisis/80`: índice de todas las ideas con estado, gate y evidencia (léelo primero)
 - `oline/`: proyecto O-line autocontenido (código, resultados agregados, modelo)
+- `db/`: plan del proyecto de defensive backs (CB + S): métricas, pruebas y orden de trabajo
 - `analisis/60`: **ideas locas** (duelos novato vs novato, peces, palomas, cigüeñas, rotación, causalidad…)
 - `eda/01_eda.ipynb`: EDA ejecutada (cohorte, mediciones, tracking del Combine y de partido, outcomes, transferencia de velocidad, factibilidad de duelos WR–CB). Solo agregados y gráficas.
 - `scripts/`: pilotos exploratorios (no finales). Requieren los CSV de Kaggle en `nfl-big-data-bowl-2027/` (no incluidos).

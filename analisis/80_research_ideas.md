@@ -75,6 +75,9 @@ Full project, model and results live in **`oline/README.md`**. Summary for the i
 - **S set style (`TESTED-NO-GO` as a trait)**: deeper sets ↔ more pressure (ρ +0.50) but ≈ 0 within team and a within-player symptom; 78% of set-depth variance is between teams.
 - **R pick robustness**: holds for drafted only, within team (0.43), mostly tackles; drops to 0.21 (n.s.) controlling snaps. **Any OL metric must be team-adjusted.**
 
+### DB — Defensive backs project (plan)
+Plan, metrics and gates in **`db/README.md`** (status `IDEA`). Leads: Break-on-Ball time (reaction after `pass_forward`, twin of the backpedal-and-break drills), plant-and-drive transition time, safety range, play-text coverage line, plus L1. Game tracking has **no ball rows**; play text names the DB on 5,071 pass plays.
+
 ### Fallback — What the Combine actually measures
 - **Q** Which Combine numbers should a scout trust, what drill is missing, and after how many snaps does game data outweigh the Combine?
 - **M** Reliability on both sides; coverage map of game movements the Combine never samples (stopping from ≥ 7 yd/s); transfer ladder by capacity; crossover snap count N*.
@@ -184,5 +187,6 @@ Lessons: name the metric ("mirror lag"; trait pricing needs a short name); show 
 | Crazy-ideas catalog | `analisis/60_ideas_locas.md` |
 | EDA | `eda/01_eda.ipynb` |
 | O-line project (code, results, model) | `oline/README.md` |
+| Defensive backs plan | `db/README.md` |
 | Data paths | `scripts/paths.py` (`BDB_DATA`, `BDB_INTERIM`) |
 | Python deps | `requirements.txt` |
